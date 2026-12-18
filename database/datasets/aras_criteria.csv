@@ -1,0 +1,7 @@
+code,name,attribute_type,weight,unit,source_key,description
+C1,Rasio Urgensi Stok,benefit,0.25,Rasio,stock_urgency,"Tingkat keterdesakan pengisian stok ulang dihitung dari (min_stock + 1) / (stock + 1). Semakin habis stok terhadap batas aman, semakin tinggi urgensinya."
+C2,Margin Laba per Unit,benefit,0.2,Rp,unit_margin,"Selisih harga jual resmi dan harga modal per kemasan (selling_price - cost_price). Semakin besar margin satuan, semakin tinggi kontribusi laba kotor."
+C3,Harga Modal per Unit,cost,0.15,Rp,cost_price,"Harga kulakan/modal per satuan produk (cost_price). Semakin rendah harga modal per unit, semakin efisien perputaran kas toko."
+C4,Estimasi Biaya Restock,cost,0.15,Rp,restock_cost,"Total anggaran belanja untuk mengembalikan stok ke tingkat aman 2x stok minimum: max(1, 2*min_stock - stock) * cost_price."
+C5,Permintaan Petani,benefit,0.15,Skor 1-5,demand_score,Skor kebutuhan komoditas hortikultura dataran tinggi Cikajang (1=Sangat Rendah s.d. 5=Sangat Tinggi) berdasarkan kategori produk dan ambang batas stok minimum.
+C6,Kelengkapan Data Teknis,benefit,0.1,Skor 1-4,data_completeness,Skor verifikasi label produk (1-4): dasar (1) + bahan aktif terisi (+1) + sasaran hama terisi (+1) + sumber rujukan produsen/distributor (+1).

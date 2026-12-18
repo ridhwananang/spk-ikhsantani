@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="id">
+    <head>
+        <meta charset="utf-8" />
+        <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1, viewport-fit=cover"
+        />
+        <meta name="theme-color" content="#0B1B15" />
+        <title>Koneksi Terputus - IkhsanTani SPK ARAS</title>
+        <style>
+            :root {
+                color-scheme: light dark;
+            }
+            * {
+                box-sizing: border-box;
+            }
+            body {
+                margin: 0;
+                min-height: 100dvh;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                padding: 1.25rem;
+                font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+                background: #0b1b15;
+                color: #faf7f0;
+            }
+            .card {
+                position: relative;
+                width: 100%;
+                max-width: 400px;
+                border-radius: 1.25rem;
+                border: 1px solid rgba(200, 169, 106, 0.3);
+                background: rgba(17, 29, 24, 0.96);
+                padding: 2rem 1.5rem;
+                text-align: center;
+                box-shadow: 0 24px 60px -15px rgba(0, 0, 0, 0.55);
+            }
+            .hairline {
+                position: absolute;
+                top: 0;
+                left: 10%;
+                right: 10%;
+                height: 2px;
+                background: linear-gradient(
+                    90deg,
+                    transparent,
+                    rgba(200, 169, 106, 0.8),
+                    transparent
+                );
+            }
+            .logo {
+                width: 72px;
+                height: 72px;
+                margin: 0 auto 1rem;
+                display: block;
+                filter: drop-shadow(0 8px 18px rgba(0, 0, 0, 0.45));
+            }
+            .badge {
+                display: inline-flex;
+                align-items: center;
+                gap: 0.4rem;
+                padding: 0.25rem 0.65rem;
+                border-radius: 9999px;
+                border: 1px solid rgba(200, 169, 106, 0.3);
+                background: rgba(200, 169, 106, 0.12);
+                color: #e6ce97;
+                font-size: 0.6875rem;
+                font-weight: 600;
+                letter-spacing: 0.12em;
+                text-transform: uppercase;
+                margin-bottom: 0.75rem;
+            }
+            h1 {
+                margin: 0 0 0.6rem;
+                font-size: 1.25rem;
+                font-weight: 700;
+                letter-spacing: -0.01em;
+            }
+            p {
+                margin: 0 0 1.5rem;
+                font-size: 0.875rem;
+                line-height: 1.55;
+                color: #b6c2bc;
+            }
+            button {
+                width: 100%;
+                min-height: 44px;
+                border: 1px solid rgba(223, 193, 128, 0.4);
+                border-radius: 0.75rem;
+                background: linear-gradient(to bottom, #e1c382, #c49f57);
+                color: #0c1410;
+                font-size: 0.875rem;
+                font-weight: 700;
+                cursor: pointer;
+                padding: 0.65rem 1.25rem;
+            }
+        </style>
+    </head>
+    <body>
+        <main class="card">
+            <div class="hairline"></div>
+            <img
+                src="/images/ikhsantani-icon-192.png"
+                alt="Logo IkhsanTani"
+                class="logo"
+            />
+            <div class="badge">Mode Luring (Offline)</div>
+            <h1>Koneksi Internet Terputus</h1>
+            <p>
+                IkhsanTani SPK ARAS memerlukan koneksi ke server agar data
+                alternatif, bobot kriteria, dan hasil perangkingan tetap
+                sinkron.
+            </p>
+            <button type="button" onclick="window.location.reload()">
+                Coba Hubungkan Lagi
+            </button>
+        </main>
+    </body>
+</html>

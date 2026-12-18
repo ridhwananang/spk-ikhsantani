@@ -1,0 +1,26 @@
+code,master_product_id,sku,name,category,unit,cost_price,selling_price,stock,min_stock,demand_score,data_completeness_score,active_ingredient,target_pests,product_info_source
+A01,168,PKM-SUP-STD-2,Super Gros KNO Kalium Nitrate,Pupuk Kimia/NPK,Kemasan Standar,46000,50000,0,5,5,1,,,
+A02,109,FNG-CHA-1KG,CHAMPION 77 WP,Fungisida,1 kg,200000,250000,0,2,4,4,tembaga hidroksida 77% (setara tembaga 50%),penyakit antraknosa; penyakit cacar daun,Nufarm (produsen) - https://cdn.nufarm.com/wp-content/uploads/sites/20/2018/06/11112151/Champion-77WP.pdf
+A03,178,LNN-VEL-KCL,VELUM,Lainnya,Kecil,192000,240000,2,3,3,1,,,
+A04,106,FNG-CAB-250G,Cabrio top 1/4,Fungisida,250 g,60000,75000,4,5,5,3,Metiram 55%; Piraklostrobin 5%,,Daftar kandungan dari pemilik toko (Pak Usman); belum dicocokkan dengan label
+A05,144,FNG-NAT-50G,Nativo 75 WG,Fungisida,50 g,76000,95000,4,4,5,4,Trifloksistrobin 25%; Tebukonazol 50%,Bercak ungu; Moler atau layu; Busuk leher; Bercak daun; Bercak kering; Antraknosa,Bayer Indonesia (produsen) - https://www.bayer.com/id-id/indonesia/divisi/crop-science/nativo
+A06,184,INS-WIN-100ML,Winder 100 EC,Insektisida,100 ml,40000,50000,4,4,5,3,Imidakloprid 100 g/l,,Daftar kandungan dari pemilik toko (Pak Usman); belum dicocokkan dengan label
+A07,133,FNG-HEX-500ML,HEXACAR 50/50 SC,Fungisida,500 ml,72000,90000,5,5,5,4,heksanokazol 50 g/l + karbendazim 50 g/l,penyakit jamur; Antraknosa; busuk daun,tokopedia.com (toko online) - https://www.tokopedia.com/trubustani/fungisida-hexacar-500-ml-mengatasi-penyakit-jamur-dan-antraknosa; belum dicocokkan dengan label
+A08,165,INS-SUM-100ML,SUMO,Insektisida,100 ml,28000,35000,8,8,5,3,Beta siflutrin 50 g/l,,Daftar kandungan dari pemilik toko (Pak Usman); belum dicocokkan dengan label
+A09,179,LNN-VEL-250ML,Velum Prime 400 SC,Lainnya,250 ml,320000,400000,3,2,3,4,fluopyram 400 g/l,nematoda puru akar (Root-knot nematode Meloidogyne sp.); Golden nematode Globodera sp,Bayer Indonesia (produsen) - https://www.bayer.com/en/id/velum
+A10,88,INS-ABA-1L,ABACEL 18 EC,Insektisida,1 L,176000,220000,3,2,4,3,Abamektin 18 g/l,,Daftar kandungan dari pemilik toko (Pak Usman); belum dicocokkan dengan label
+A11,94,FNG-AMI-BSR,AMISTART,Fungisida,Besar,208000,260000,4,3,4,3,Azoksistrobin 200 g/l; Difenokonazol 125 g/l,,Daftar kandungan dari pemilik toko (Pak Usman); belum dicocokkan dengan label
+A12,93,ZPT-AMB-1L,Ambition,ZPT & Perekat,1 L,148000,185000,4,3,4,1,,,
+A13,147,FNG-ORO-500ML,Orondis Opti 6/400 SC,Fungisida,500 ml,148000,185000,4,3,4,4,oksatiapiprolin 6 g/l + klorotalonil 400 g/l,Penyakit embun bulu (Pseudoperonospora cubensis); Penyakit busuk daun (Phytophthora infestans),Syngenta Indonesia (produsen) - https://www.syngenta.co.id/product/crop-protection/fungisida/orondis-opti-6400-sc
+A14,105,FNG-CAB-500G,Cabrio top 1/2,Fungisida,500 g,124000,155000,4,3,4,3,Metiram 55%; Piraklostrobin 5%,,Daftar kandungan dari pemilik toko (Pak Usman); belum dicocokkan dengan label
+A15,112,INS-CUR-500ML,Curacron 1/2,Insektisida,500 ml,116000,145000,5,4,5,4,profenofos 500 g/l,"Ulat grayak, thrips, kutu daun, lalat buah, penggerek umbi, perusak daun, ulat krop, kutu loncat, penggerek batang, penggerek pucuk, ulat buah",Syngenta Indonesia (produsen) - https://www.syngenta.co.id/product/crop-protection/insektisida/curacron-500-ec
+A16,161,INS-SIL-250ML,SILDOK,Insektisida,250 ml,52000,65000,5,4,5,1,,,
+A17,53,PKM-PHO-100KG,Phosgrok 100 kg ZA,Pupuk Kimia/NPK,100 kg,552000,600000,6,5,5,1,,,
+A18,103,INS-BES-100G,BESVIDOR 25 WP,Insektisida,100 g,24000,30000,7,6,5,1,,,
+A19,150,INS-POU-500ML,Pounce 20 EC,Insektisida,500 ml,28000,35000,10,9,5,4,permetrin 20 g/l,wereng; penggerek batang; hama serangga,FMC Indonesia (produsen) - https://ag.fmc.com/id/en/products/insecticides/pounce-20-ec
+A20,22,INS-END-100ML,Endure 120 SC,Insektisida,100 ml,308000,385000,4,2,4,4,Spinetoram,Plutella xylostella (ulat daun); Crocidolomia pavonana (ulat krop); ulat grayak (Spodoptera litura); penggerek batang padi,Corteva Indonesia (produsen) - https://www.corteva.com/id/solusi-benih-hibrida-dan-pengendalian-hama-gulma-penyakit/Endure-120-SC-kubis.html
+A21,4,INS-ALG-100G,Alget 75 WP,Insektisida,100 g,148000,185000,4,2,4,1,,,
+A22,115,INS-DEM-1-4,DEMOLIS,Insektisida,1/4,132000,165000,5,3,4,1,,,
+A23,119,FNG-DOB-STD,DOBRA 50 WP,Fungisida,Kemasan Standar,72000,90000,8,6,5,1,,,
+A24,51,PKM-NPK-STD,NPK,Pupuk Kimia/NPK,Kemasan Standar,782000,850000,6,3,4,1,,,
+A25,104,HRB-BOR-STD,Boral 480 SC,Herbisida,Kemasan Standar,156000,195000,6,3,4,4,Sulfentrazon 480 g/L,gulma berdaun lebar; teki; rumput,FMC Indonesia (produsen) - https://ag.fmc.com/id/en/products/herbicides/boral-480-sc

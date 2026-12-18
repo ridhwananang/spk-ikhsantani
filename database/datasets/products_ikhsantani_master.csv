@@ -1,0 +1,190 @@
+id,sku,name,category,unit,cost_price,selling_price,stock,min_stock,active_ingredient,target_pests,last_updated_at,created_at,updated_at,deleted_at,product_info_source,is_cost_price_estimated
+1,UMM-ABS-STD,ABSA,Belum Dikategorikan,Belum diisi,127500,150000,9,3,,,,,,,,true
+2,HRB-ADM-STD,Admil 160 SL,Herbisida,Belum diisi,76000,95000,14,5,"{""Amonium glufosinat 160 g/l (setara glufosinat 146,2 g/l)""}",,,,,,Daftar kandungan dari pemilik toko (Pak Usman); belum dicocokkan dengan label,true
+3,UMM-AGI-1-4,AGIL,Belum Dikategorikan,1/4,72000,85000,19,6,"{""propakuizafop 100 g/l""}","{""gulma berdaun sempit (rumput)""}",,,,,tokopedia.com (toko online) - https://www.tokopedia.com/rustani21/herbisida-agil-100ec-250ml-bahan-aktif-propaquizafop-100g-l; belum dicocokkan dengan label,true
+4,INS-ALG-100G,Alget 75 WP,Insektisida,100 g,148000,185000,4,2,,,,,,,,true
+5,UMM-ATO-STD,ATONIK,Belum Dikategorikan,Belum diisi,59500,70000,14,5,,,,,,,,true
+6,UMM-AUR-STD,AUREFA,Belum Dikategorikan,Belum diisi,38000,45000,12,9,,,,,,,,true
+7,UMM-AZO-STD,AZOP,Belum Dikategorikan,Belum diisi,140000,165000,7,4,,,,,,,,true
+8,UMM-BAK-STD,BAKTOSIN,Belum Dikategorikan,Belum diisi,68000,80000,18,6,,,,,,,,true
+9,UMM-BAN-STD,Banu Sri,Belum Dikategorikan,Belum diisi,32500,38000,10,9,,,,,,,,true
+10,UMM-BIG-1-2,BIG POSPON,Belum Dikategorikan,1/2,93500,110000,8,4,,,,,,,,true
+11,ZPT-BIG-STD,Bigger Pembesar Umbi,ZPT & Perekat,Belum diisi,52000,65000,9,4,,,,,,,,true
+12,UMM-BIO-STD,BIO NASA,Belum Dikategorikan,Belum diisi,76500,90000,7,5,,,,,,,,true
+13,UMM-BIO-STD-2,Bion,Belum Dikategorikan,Belum diisi,167500,197000,4,2,,,,,,,,true
+14,UMM-BLO-STD,Block up,Belum Dikategorikan,Belum diisi,76500,90000,21,6,,,,,,,,true
+15,INS-CAL-250ML,Callicron 500 EC,Insektisida,250 ml,56000,70000,10,7,"{""profenofos 500 g/l""}","{""kutu2an"",""ulat"",""hama kutu"",""hama ulat""}",,,,,Angka Jaya Agro (distributor) - https://angkajayaagro.com/product/callicron-500-ec/; belum dicocokkan dengan label,true
+16,UMM-CAP-STD,CAPTIP,Belum Dikategorikan,Belum diisi,93500,110000,11,7,,,,,,,,true
+17,ZPT-CHE-STD,Cheetah 490 SL,ZPT & Perekat,Belum diisi,32000,40000,22,11,"{""etefon 490 g/l""}","{""meningkatkan produksi karet"",""memperpanjang masa produksi tanaman karet (zat pengatur tumbuh)""}",,,,,tokopedia.com (toko online) - https://www.tokopedia.com/mahakamagro/mahakam-cheetah-490-sl-100-ml-zat-pengatur-tumbuh-tanaman-zpt-untuk-meningkatkan-produksi-karet-1729694269081749923; belum dicocokkan dengan label,true
+18,UMM-COM-STD,COMPIDOR CAIR,Belum Dikategorikan,Belum diisi,59500,70000,5,6,,,,,,,,true
+19,UMM-CUR-STD,CURZET,Belum Dikategorikan,Belum diisi,93500,110000,15,5,,,,,,,,true
+20,FNG-DAC-500G,DACONIL 75WP,Fungisida,500 g,77000,96000,14,5,"{""klorotalonil 75%""}","{""Antraknosa (Patek)"",""Busuk Daun (Phytophthora)"",""Embun Bulu (Downy Mildew)"",""Bercak Daun (Cercospora)""}",,,,,purotani.id (toko online) - https://purotani.id/product/fungisida-daconil-75wp-solusi-ampuh-basmi-jamur-dan-penyakit-tanaman/; belum dicocokkan dengan label,true
+21,FNG-DEM-STD,Demetromorf,Fungisida,Belum diisi,108000,135000,9,6,,,,,,,,true
+22,INS-END-100ML,Endure 120 SC,Insektisida,100 ml,308000,385000,4,2,"{""Spinetoram""}","{""Plutella xylostella (ulat daun)"",""Crocidolomia pavonana (ulat krop)"",""ulat grayak (Spodoptera litura)"",""penggerek batang padi""}",,,,,Corteva Indonesia (produsen) - https://www.corteva.com/id/solusi-benih-hibrida-dan-pengendalian-hama-gulma-penyakit/Endure-120-SC-kubis.html,true
+23,FNG-EQU-STD,Equation Pro 52 WG,Fungisida,Belum diisi,88000,110000,13,7,"{""Simoksanil 29%"",""Famoksadon 22,5%""}","{""Busuk daun (Phytophthora infestans)"",""Bercak ungu (Alternaria porri)""}",,,,,Corteva Indonesia (produsen) - https://www.corteva.com/id/solusi-benih-hibrida-dan-pengendalian-hama-gulma-penyakit/equation_pro_52_WG.html,true
+24,UMM-EQU-BSR,EQUISEN,Belum Dikategorikan,Besar,102000,120000,12,6,,,,,,,,true
+25,ZPT-ETH-100ML,Ethrel 480 SL,ZPT & Perekat,100 ml,36000,45000,17,6,"{""etefon 480 g/l""}","{""zat pengatur tumbuh tanaman""}",,,,,Bayer Indonesia (produsen) - https://www.bayer.com/en/id/ethrel-480-sl,true
+26,UMM-FOR-1L,FORPOS,Belum Dikategorikan,1 L,76500,90000,15,5,,,,,,,,true
+27,UMM-FUR-STD,FURADAN,Belum Dikategorikan,Belum diisi,38000,45000,5,6,"{""Karbofuran 3%""}",,,,,,Daftar kandungan dari pemilik toko (Pak Usman); belum dicocokkan dengan label,true
+28,ZPT-GIB-STD,GIBRO,ZPT & Perekat,Belum diisi,24000,30000,23,10,,,,,,,,true
+29,HRB-GRA-500ML,Gramoxone 276SL,Herbisida,500 ml,36000,45000,15,7,"{""parakuat diklorida 276 g/l""}","{""gulma berdaun lebar (Ageratum conyzoides)"",""berdaun sempit (Digitaria ciliaris)"",""teki (Cyperus rotundus)""}",,,,,Syngenta Indonesia (produsen) - https://www.syngenta.co.id/product/crop-protection/herbisida/gramoxone-276-sl,true
+30,UMM-GRO-STD,GROMET,Belum Dikategorikan,Belum diisi,59500,70000,9,6,,,,,,,,true
+31,UMM-HIG-STD,HIGROW,Belum Dikategorikan,Belum diisi,34000,40000,15,7,,,,,,,,true
+32,UMM-ICH-STD,ICHIPON,Belum Dikategorikan,Belum diisi,34000,40000,13,7,,,,,,,,true
+33,UMM-IND-STD,Indomort,Belum Dikategorikan,Belum diisi,34000,40000,19,10,,,,,,,,true
+34,UMM-JAV-STD,Java Bloom,Belum Dikategorikan,Belum diisi,127500,150000,9,3,"{""Nitrogen (N) Nitrat 13,08%"",""Kalium (K2O) 45,6%"",""Kadar Air 0,96%""}",,,,,,Daftar kandungan dari pemilik toko (Pak Usman); belum dicocokkan dengan label,true
+35,UMM-JUM-STD,Jum Gen,Belum Dikategorikan,Belum diisi,59500,70000,9,4,,,,,,,,true
+36,UMM-KAR-STD,KARATE,Belum Dikategorikan,Belum diisi,13000,15000,8,6,,,,,,,,true
+37,UMM-KIR-STD,KIRARI,Belum Dikategorikan,Belum diisi,59500,70000,13,5,,,,,,,,true
+38,UMM-LAN-STD,LANTIS,Belum Dikategorikan,Belum diisi,51000,60000,9,4,"{""B.S. Alkylated 225 g/lt"",""P.E. Alkylated 75 g/lt""}",,,,,,Daftar kandungan dari pemilik toko (Pak Usman); belum dicocokkan dengan label,true
+39,UMM-LAR-STD,Laris,Belum Dikategorikan,Belum diisi,42500,50000,23,6,,,,,,,,true
+40,UMM-LUC-STD,LUCERO,Belum Dikategorikan,Belum diisi,38000,45000,17,9,,,,,,,,true
+41,UMM-MAG-STD,MAGNESIUM SULFAT,Belum Dikategorikan,Belum diisi,17000,20000,22,9,,,,,,,,true
+42,UMM-MAR-STD,MARSAL,Belum Dikategorikan,Belum diisi,68000,80000,14,6,"{""Karbosulfan 200,11 g/l""}",,,,,,Daftar kandungan dari pemilik toko (Pak Usman); belum dicocokkan dengan label,true
+43,FNG-MET-STD,Metazeb,Fungisida,Belum diisi,88000,110000,9,5,,,,,,,,true
+44,UMM-MET-STD,METINDO,Belum Dikategorikan,Belum diisi,38000,45000,14,8,,,,,,,,true
+45,UMM-MET-STD-2,Metrieb,Belum Dikategorikan,Belum diisi,76500,90000,11,4,,,,,,,,true
+46,UMM-MKP-STD,MKP,Belum Dikategorikan,Belum diisi,51000,60000,10,5,,,,,,,,true
+47,UMM-MOP-STD,MOPENTO,Belum Dikategorikan,Belum diisi,102000,120000,5,5,,,,,,,,true
+48,UMM-MP4-STD,MP 4,Belum Dikategorikan,Belum diisi,30000,35000,22,7,,,,,,,,true
+49,UMM-NAZ-1-4,NAZOL,Belum Dikategorikan,1/4,47000,55000,15,5,,,,,,,,true
+50,UMM-NEB-STD,NEBIZIN,Belum Dikategorikan,Belum diisi,68000,80000,12,5,,,,,,,,true
+51,PKM-NPK-STD,NPK,Pupuk Kimia/NPK,Belum diisi,782000,850000,6,3,,,,,,,,true
+52,PKM-ORE-STD,Orea,Pupuk Kimia/NPK,Belum diisi,184000,200000,10,6,,,,,,,,true
+53,PKM-PHO-100KG,Phosgrok 100 kg ZA,Pupuk Kimia/NPK,100 kg,552000,600000,6,5,,,,,,,,true
+54,UMM-PHO-STD,PHOSPAT,Belum Dikategorikan,Belum diisi,55000,65000,7,4,,,,,,,,true
+55,UMM-PLY-STD,PLY TOP,Belum Dikategorikan,Belum diisi,123000,145000,7,4,,,,,,,,true
+56,UMM-POL-STD,POLERAM,Belum Dikategorikan,Belum diisi,68000,80000,11,7,"{""Mankozeb 80%""}",,,,,,Daftar kandungan dari pemilik toko (Pak Usman); belum dicocokkan dengan label,true
+57,UMM-POS-STD,Posnupos,Belum Dikategorikan,Belum diisi,81000,95000,19,7,,,,,,,,true
+58,UMM-PRE-STD,Prety,Belum Dikategorikan,Belum diisi,17000,20000,22,9,,,,,,,,true
+59,FNG-PRI-STD,Primafos,Fungisida,Belum diisi,152000,190000,9,3,,,,,,,,true
+60,UMM-PRI-STD,PRIMAPOS,Belum Dikategorikan,Belum diisi,76500,90000,5,4,,,,,,,,true
+61,FNG-PRO-400G,Procure 20 WP,Fungisida,400 g,52000,65000,16,6,"{""simoksanil 20%""}",,,,,,Dharma Guna Wibawa (distributor) - https://dharmagunawibawa.co.id/katalog-produk/fungisida/procure-20-wp; belum dicocokkan dengan label,true
+62,UMM-PRO-STD,PROMOTRIN,Belum Dikategorikan,Belum diisi,38000,45000,21,7,,,,,,,,true
+63,PKM-PUT-1KG,PUTRI,Pupuk Kimia/NPK,1 kg,23000,25000,17,8,,,,,,,,true
+64,HRB-RED-1L,REDZONE 276 SL,Herbisida,1 L,64000,80000,11,4,"{""parakuat diklorida 276 g/l""}","{""Gulma berdaun lebar"",""Ageratum conyzoides"",""Clidemia hirta"",""Gulma golongan rumput"",""Ottochloa nodosa"",""Paspalum conjugatum""}",,,,,benihberkahberseri.com (toko online) - https://benihberkahberseri.com/product-herbisida-redzone.html; belum dicocokkan dengan label,true
+65,UMM-ROU-STD,ROUND UP,Belum Dikategorikan,Belum diisi,76500,90000,7,5,"{""glifosat isopropilamina 486 g/l""}","{""gulma umum (herbisida purna tumbuh)""}",,,,,tokopedia.com (toko online) - https://www.tokopedia.com/cv-dwitama-subur-makmur/herbisida-roundup-486-sl-with-biosorb-bahan-aktif-ipa-glifosat-486-g-l-setara-dengan-glifosat-360-g-l-1732090565525014366; belum dicocokkan dengan label,true
+66,UMM-SEL-STD,SELDEN,Belum Dikategorikan,Belum diisi,30000,35000,31,9,,,,,,,,true
+67,UMM-SEL-STD-2,SELENADE,Belum Dikategorikan,Belum diisi,187000,220000,9,3,,,,,,,,true
+68,INS-SID-STD,SIDAMETRIN,Insektisida,Belum diisi,28000,35000,34,10,,,,,,,,true
+69,UMM-SIP-STD,SIPUTOK,Belum Dikategorikan,Belum diisi,30000,35000,22,7,,,,,,,,true
+70,UMM-SUB-STD,SUBUR,Belum Dikategorikan,Belum diisi,93500,110000,9,7,,,,,,,,true
+71,PKM-SUP-STD,Supergro,Pupuk Kimia/NPK,Belum diisi,46000,50000,14,5,,,,,,,,true
+72,PKM-SWA-1KG,Swallow 80 WP,Pupuk Kimia/NPK,1 kg,46000,50000,12,5,"{""Sulfur (S) 83% (+ unsur hara makro & mikro)""}",,,,,,Daftar kandungan dari pemilik toko (Pak Usman); belum dicocokkan dengan label,true
+73,UMM-TAF-STD,TAF,Belum Dikategorikan,Belum diisi,64000,75000,11,6,,,,,,,,true
+74,UMM-TER-STD,Terinol,Belum Dikategorikan,Belum diisi,140000,165000,7,3,,,,,,,,true
+75,UMM-TOK-STD,Tokontok,Belum Dikategorikan,Belum diisi,55000,65000,16,7,,,,,,,,true
+76,UMM-TOR-STD,TORBINOL,Belum Dikategorikan,Belum diisi,140000,165000,7,3,"{""azoksistrobin 300 g/l + difenokonazol 180 g/l""}","{""blas Pyricularia oryzae"",""antraknosa Colletotrichum sp."",""bercak coklat Alternaria solani""}",,,,,tokopedia.com (toko online) - https://www.tokopedia.com/tokosam79/fungisida-torbinol-480-sc-pak-tani-80ml-kemasan-pabrik; belum dicocokkan dengan label,true
+77,UMM-TRI-STD,Tricon,Belum Dikategorikan,Belum diisi,47000,55000,13,6,,,,,,,,true
+78,UMM-ULT-STD,ULTRADAP,Belum Dikategorikan,Belum diisi,47000,55000,7,5,,,,,,,,true
+79,UMM-UNP-STD,UN PRO,Belum Dikategorikan,Belum diisi,30000,35000,22,6,,,,,,,,true
+80,UMM-UNG-STD,Ungro,Belum Dikategorikan,Belum diisi,38000,45000,27,9,,,,,,,,true
+81,UMM-VAS-STD,VASITRIN,Belum Dikategorikan,Belum diisi,76500,90000,14,7,,,,,,,,true
+82,UMM-WET-STD,Wetaeb,Belum Dikategorikan,Belum diisi,89000,105000,5,6,,,,,,,,true
+83,UMM-WIN-STD,Winco,Belum Dikategorikan,Belum diisi,102000,120000,7,4,,,,,,,,true
+84,UMM-YAS-STD,Yasitrin,Belum Dikategorikan,Belum diisi,42500,50000,14,6,,,,,,,,true
+85,UMM-ZOR-STD,ZORVEK,Belum Dikategorikan,Belum diisi,166000,195000,8,3,,,,,,,,true
+86,INS-ABA-250ML,ABACEL,Insektisida,250 ml,56000,70000,12,4,"{""Abamektin 18 g/l""}",,,,,,Daftar kandungan dari pemilik toko (Pak Usman); belum dicocokkan dengan label,true
+87,INS-ABA-500ML,ABACEL,Insektisida,500 ml,96000,120000,14,6,"{""Abamektin 18 g/l""}",,,,,,Daftar kandungan dari pemilik toko (Pak Usman); belum dicocokkan dengan label,true
+88,INS-ABA-1L,ABACEL 18 EC,Insektisida,1 L,176000,220000,3,2,"{""Abamektin 18 g/l""}",,,,,,Daftar kandungan dari pemilik toko (Pak Usman); belum dicocokkan dengan label,true
+89,INS-ABA-100ML,Abacel 18 EC,Insektisida,100 ml,32000,40000,29,10,"{""Abamektin 18 g/l""}",,,,,,Daftar kandungan dari pemilik toko (Pak Usman); belum dicocokkan dengan label,true
+90,INS-ABE-BSR,ABEN,Insektisida,Besar,116000,145000,16,7,"{""Emamektin benzoat 22 g/l""}",,,,,,Daftar kandungan dari pemilik toko (Pak Usman); belum dicocokkan dengan label,true
+91,INS-ABE-KCL,ABEN,Insektisida,Kecil,60000,75000,9,4,"{""Emamektin benzoat 22 g/l""}",,,,,,Daftar kandungan dari pemilik toko (Pak Usman); belum dicocokkan dengan label,true
+92,FNG-ACR-40G,Acrobat 50 WP,Fungisida,40 g,36000,45000,9,7,"{""dimetomorf 50%""}","{""embun bulu"",""hawar daun"",""Phytophthora infestans"",""Peronospora destructor"",""Plasmopara viticola""}",,,,,pertanianindonesia.com (toko online) - https://pertanianindonesia.com/blog/acrobat-fungisida; belum dicocokkan dengan label,true
+93,ZPT-AMB-1L,Ambition,ZPT & Perekat,1 L,148000,185000,4,3,,,,,,,,true
+94,FNG-AMI-BSR,AMISTART,Fungisida,Besar,208000,260000,4,3,"{""Azoksistrobin 200 g/l"",""Difenokonazol 125 g/l""}",,,,,,Daftar kandungan dari pemilik toko (Pak Usman); belum dicocokkan dengan label,true
+95,FNG-AMI-KCL,AMISTART,Fungisida,Kecil,204000,255000,8,3,"{""Azoksistrobin 200 g/l"",""Difenokonazol 125 g/l""}",,,,,,Daftar kandungan dari pemilik toko (Pak Usman); belum dicocokkan dengan label,true
+96,FNG-ANT-1KG,ANTRACOL,Fungisida,1 kg,120000,150000,6,2,"{""Propineb 70% (+ Zinc)""}",,,,,,Daftar kandungan dari pemilik toko (Pak Usman); belum dicocokkan dengan label,true
+97,FNG-ANT-250G,ANTRACOL,Fungisida,250 g,40000,50000,7,4,"{""Propineb 70% (+ Zinc)""}",,,,,,Daftar kandungan dari pemilik toko (Pak Usman); belum dicocokkan dengan label,true
+98,FNG-ANT-500G,Antracol 70 WP,Fungisida,500 g,68000,85000,7,4,"{""Propineb 70%""}",,,,,,Bayer Indonesia (produsen) - https://www.bayer.com/id-id/indonesia/divisi/crop-science/antracol,true
+99,INS-ARJ-250ML,ARJUNA,Insektisida,250 ml,132000,165000,5,2,"{""Klorfenapir 200 g/l""}",,,,,,Daftar kandungan dari pemilik toko (Pak Usman); belum dicocokkan dengan label,true
+100,INS-ARJ-80ML,Arjuna 200 EC,Insektisida,80 ml,48000,60000,10,6,"{""Klorfenapir 200 g/l""}",,,,,,Daftar kandungan dari pemilik toko (Pak Usman); belum dicocokkan dengan label,true
+101,FNG-BEN-STD,Bendas 50 WP,Fungisida,Belum diisi,76000,95000,13,5,,,,,,,,true
+102,FNG-BES-100G,BESROMIL 35 WP,Fungisida,100 g,32000,40000,18,9,,,,,,,,true
+103,INS-BES-100G,BESVIDOR 25 WP,Insektisida,100 g,24000,30000,7,6,,,,,,,,true
+104,HRB-BOR-STD,Boral 480 SC,Herbisida,Belum diisi,156000,195000,6,3,"{""Sulfentrazon 480 g/L""}","{""gulma berdaun lebar"",""teki"",""rumput""}",,,,,FMC Indonesia (produsen) - https://ag.fmc.com/id/en/products/herbicides/boral-480-sc,true
+105,FNG-CAB-500G,Cabrio top 1/2,Fungisida,500 g,124000,155000,4,3,"{""Metiram 55%"",""Piraklostrobin 5%""}",,,,,,Daftar kandungan dari pemilik toko (Pak Usman); belum dicocokkan dengan label,true
+106,FNG-CAB-250G,Cabrio top 1/4,Fungisida,250 g,60000,75000,4,5,"{""Metiram 55%"",""Piraklostrobin 5%""}",,,,,,Daftar kandungan dari pemilik toko (Pak Usman); belum dicocokkan dengan label,true
+107,INS-CAL-500ML,CALICRON,Insektisida,500 ml,108000,135000,12,5,,,,,,,,true
+108,INS-CAL-10ML,CALICRON,Insektisida,10 ml,24000,30000,17,10,,,,,,,,true
+109,FNG-CHA-1KG,CHAMPION 77 WP,Fungisida,1 kg,200000,250000,0,2,"{""tembaga hidroksida 77% (setara tembaga 50%)""}","{""penyakit antraknosa"",""penyakit cacar daun""}",,,,,Nufarm (produsen) - https://cdn.nufarm.com/wp-content/uploads/sites/20/2018/06/11112151/Champion-77WP.pdf,true
+110,INS-CUR-250ML,CURACRON,Insektisida,250 ml,60000,75000,11,5,"{""profenofos 500 g/l""}","{""Ulat grayak, thrips, kutu daun, lalat buah, penggerek umbi, perusak daun, ulat krop, kutu loncat, penggerek batang, penggerek pucuk, ulat buah""}",,,,,Syngenta Indonesia (produsen) - https://www.syngenta.co.id/product/crop-protection/insektisida/curacron-500-ec,true
+111,INS-CUR-100ML,CURACRON,Insektisida,100 ml,28000,35000,16,10,"{""profenofos 500 g/l""}","{""Ulat grayak, thrips, kutu daun, lalat buah, penggerek umbi, perusak daun, ulat krop, kutu loncat, penggerek batang, penggerek pucuk, ulat buah""}",,,,,Syngenta Indonesia (produsen) - https://www.syngenta.co.id/product/crop-protection/insektisida/curacron-500-ec,true
+112,INS-CUR-500ML,Curacron 1/2,Insektisida,500 ml,116000,145000,5,4,"{""profenofos 500 g/l""}","{""Ulat grayak, thrips, kutu daun, lalat buah, penggerek umbi, perusak daun, ulat krop, kutu loncat, penggerek batang, penggerek pucuk, ulat buah""}",,,,,Syngenta Indonesia (produsen) - https://www.syngenta.co.id/product/crop-protection/insektisida/curacron-500-ec,true
+113,INS-CUR-250ML-2,Curacron 1/4,Insektisida,250 ml,116000,145000,12,4,"{""profenofos 500 g/l""}","{""Ulat grayak, thrips, kutu daun, lalat buah, penggerek umbi, perusak daun, ulat krop, kutu loncat, penggerek batang, penggerek pucuk, ulat buah""}",,,,,Syngenta Indonesia (produsen) - https://www.syngenta.co.id/product/crop-protection/insektisida/curacron-500-ec,true
+114,INS-DEC-500ML,DECIS,Insektisida,500 ml,112000,140000,10,4,"{""deltametrin 25 g/l""}",,,,,,Bayer Indonesia (produsen) - https://www.bayer.com/id-id/indonesia/divisi/crop-science/decis,true
+115,INS-DEM-1-4,DEMOLIS,Insektisida,1/4,132000,165000,5,3,,,,,,,,true
+116,INS-DEM-KCL,DEMOLIS,Insektisida,Kecil,68000,85000,12,6,,,,,,,,true
+117,INS-DEM-500ML,Demolish 1/2,Insektisida,500 ml,44000,55000,11,6,"{""Abamektin 18 g/l""}",,,,,,Daftar kandungan dari pemilik toko (Pak Usman); belum dicocokkan dengan label,true
+118,INS-DEM-100ML,Demolish 18 EC,Insektisida,100 ml,132000,165000,6,3,"{""abamektin 18 g/l""}",,,,,,Dharma Guna Wibawa (distributor) - https://dharmagunawibawa.co.id/katalog-produk/insektisida/demolish-18-ec; belum dicocokkan dengan label,true
+119,FNG-DOB-STD,DOBRA 50 WP,Fungisida,Belum diisi,72000,90000,8,6,,,,,,,,true
+120,INS-EAS-50G,Easy 50 SP,Insektisida,50 g,36000,45000,20,7,,,,,,,,true
+121,INS-EMA-STD,Emacel k,Insektisida,Belum diisi,52000,65000,12,4,"{""Emamektin benzoat 30 g/l""}",,,,,,Daftar kandungan dari pemilik toko (Pak Usman); belum dicocokkan dengan label,true
+122,UMM-EMA-1-4,EMASEL,Belum Dikategorikan,1/4,81000,95000,7,6,,,,,,,,true
+123,UMM-EMA-KCL,EMASEL,Belum Dikategorikan,Kecil,42500,50000,14,5,,,,,,,,true
+124,INS-FEN-BSR,FENITE,Insektisida,Besar,192000,240000,7,3,"{""Lufenuron 75 g/l"",""Emamektin benzoat 75 g/l""}",,,,,,Daftar kandungan dari pemilik toko (Pak Usman); belum dicocokkan dengan label,true
+125,INS-FEN-KCL,FENITE,Insektisida,Kecil,80000,100000,12,6,"{""Lufenuron 75 g/l"",""Emamektin benzoat 75 g/l""}",,,,,,Daftar kandungan dari pemilik toko (Pak Usman); belum dicocokkan dengan label,true
+126,INS-FOL-1L,Foltus 400 SL,Insektisida,1 L,52000,65000,12,4,"{""Dimehipo 400 g/l""}",,,,,,Daftar kandungan dari pemilik toko (Pak Usman); belum dicocokkan dengan label,true
+127,ZPT-FUL-30ML,FULTAR 250 SC,ZPT & Perekat,30 ml,28000,35000,19,7,"{""paklobutrazol 250 g/l""}","{""meningkatkan bobot umbi"",""hasil/tanam"",""hasil/ha (zat pengatur tumbuh)""}",,,,,tokotanisubur.wordpress.com (toko online) - https://tokotanisubur.wordpress.com/2017/03/04/zat-pengatur-tumbuh-fultar-250-sc/; belum dicocokkan dengan label,true
+128,PKM-GAN-BSR,Gandasil B,Pupuk Kimia/NPK,Besar,73500,80000,11,7,,,,,,,,true
+129,ZPT-GLU-50CC,Glumon 10 GL,ZPT & Perekat,50 cc,28000,35000,17,7,,,,,,,,true
+130,INS-GOR-BSR,Gordon 320 EC,Insektisida,Besar,116000,145000,11,4,"{""Klorfenapir 320 g/l""}",,,,,,Daftar kandungan dari pemilik toko (Pak Usman); belum dicocokkan dengan label,true
+131,HRB-GRA-1L,GRAMOXON,Herbisida,1 L,64000,80000,20,7,"{""Parakuat diklorida 276 g/l (setara ion parakuat 200 g/l)""}",,,,,,Daftar kandungan dari pemilik toko (Pak Usman); belum dicocokkan dengan label,true
+132,HRB-GRA-250ML,GRAMOXON,Herbisida,250 ml,28000,35000,16,8,"{""Parakuat diklorida 276 g/l (setara ion parakuat 200 g/l)""}",,,,,,Daftar kandungan dari pemilik toko (Pak Usman); belum dicocokkan dengan label,true
+133,FNG-HEX-500ML,HEXACAR 50/50 SC,Fungisida,500 ml,72000,90000,5,5,"{""heksanokazol 50 g/l + karbendazim 50 g/l""}","{""penyakit jamur"",""Antraknosa"",""busuk daun""}",,,,,tokopedia.com (toko online) - https://www.tokopedia.com/trubustani/fungisida-hexacar-500-ml-mengatasi-penyakit-jamur-dan-antraknosa; belum dicocokkan dengan label,true
+134,INS-JOK-100G,Joker 75 SP,Insektisida,100 g,28000,35000,27,10,,,,,,,,true
+135,UMM-KNO-STD,KNO. CAIR,Belum Dikategorikan,Belum diisi,38000,45000,10,10,,,,,,,,true
+136,UMM-KNO-STD-2,KNO. M,Belum Dikategorikan,Belum diisi,59500,70000,21,7,,,,,,,,true
+137,UMM-KNO-STD-3,KNO. P,Belum Dikategorikan,Belum diisi,72000,85000,15,6,,,,,,,,true
+138,FNG-MAN-STD,MANCO,Fungisida,Belum diisi,96000,120000,10,5,"{""Mankozeb 80% (+ Zn++ & Mn++)""}",,,,,,Daftar kandungan dari pemilik toko (Pak Usman); belum dicocokkan dengan label,true
+139,FNG-MAN-1KG,MANCO 80WP,Fungisida,1 kg,76000,95000,21,7,,,,,,,,true
+140,FNG-MAN-STD-2,Manco/Hira,Fungisida,Belum diisi,20000,25000,18,9,,,,,,,,true
+141,FNG-MAN-1KG-2,MANTEB 80 WP,Fungisida,1 kg,64000,80000,9,4,"{""Mankozeb 80%""}",,,,,,Daftar kandungan dari pemilik toko (Pak Usman); belum dicocokkan dengan label,true
+142,UMM-MAS-STD,MASTER,Belum Dikategorikan,Belum diisi,72000,85000,16,7,,,,,,,,true
+143,FNG-MIR-100ML,Miravis Duo 75/125 SC,Fungisida,100 ml,160000,200000,10,4,"{""pidiflumetofen 75 g/l + difenokonazol 125 g/l""}","{""bercak ungu (Alternaria porri)"",""embun tepung (Podosphaera xanthii)"",""bercak kering (Alternaria solani)"",""hawar daun (Exserohilum turcicum)"",""bercak sempit (Cercospora oryzae)"",""hawar daun bakteri (Xanthomonas oryzae)""}",,,,,Syngenta Indonesia (produsen) - https://www.syngenta.co.id/product/crop-protection/fungisida/miravis-duo-75125-sc,true
+144,FNG-NAT-50G,Nativo 75 WG,Fungisida,50 g,76000,95000,4,4,"{""Trifloksistrobin 25%"",""Tebukonazol 50%""}","{""Bercak ungu"",""Moler atau layu"",""Busuk leher"",""Bercak daun"",""Bercak kering"",""Antraknosa""}",,,,,Bayer Indonesia (produsen) - https://www.bayer.com/id-id/indonesia/divisi/crop-science/nativo,true
+145,PKM-NAT-1KG,Natural,Pupuk Kimia/NPK,1 kg,16500,18000,12,6,,,,,,,,true
+146,PKM-NAT-1KG-2,Natural Kalsium 99%,Pupuk Kimia/NPK,1 kg,27500,30000,29,10,,,,,,,,true
+147,FNG-ORO-500ML,Orondis Opti 6/400 SC,Fungisida,500 ml,148000,185000,4,3,"{""oksatiapiprolin 6 g/l + klorotalonil 400 g/l""}","{""Penyakit embun bulu (Pseudoperonospora cubensis)"",""Penyakit busuk daun (Phytophthora infestans)""}",,,,,Syngenta Indonesia (produsen) - https://www.syngenta.co.id/product/crop-protection/fungisida/orondis-opti-6400-sc,true
+148,INS-PEG-80ML,Pegasus 500 SC,Insektisida,80 ml,80000,100000,10,4,"{""diafenthiuron 500 g/l""}","{""kutu daun"",""Spodoptera exigua (ulat perusak daun)"",""kutu kebul (Bemisia tabaci)"",""tungau kuning"",""thrips"",""Plutella xylostella""}",,,,,Syngenta Indonesia (produsen) - https://www.syngenta.co.id/product/crop-protection/insektisida/pegasus-500-sc,true
+149,FNG-PEN-500ML,PENTACUR 722 SL,Fungisida,500 ml,108000,135000,8,4,"{""Propamokarb hidroklorida 722 g/l""}",,,,,,Daftar kandungan dari pemilik toko (Pak Usman); belum dicocokkan dengan label,true
+150,INS-POU-500ML,Pounce 20 EC,Insektisida,500 ml,28000,35000,10,9,"{""permetrin 20 g/l""}","{""wereng"",""penggerek batang"",""hama serangga""}",,,,,FMC Indonesia (produsen) - https://ag.fmc.com/id/en/products/insecticides/pounce-20-ec,true
+151,INS-PRE-BSR,PREVATON,Insektisida,Besar,116000,145000,10,4,"{""klorantraniliprol 50 g/l""}","{""Penggerek batang padi"",""penggerek jagung Asia (Ostrinia furnacalis)"",""ulat kantong Metisa plana""}",,,,,FMC Indonesia (produsen) - https://ag.fmc.com/id/en/products/insecticides/prevathon-50-sc,true
+152,INS-PRE-KCL,PREVATON,Insektisida,Kecil,76000,95000,16,7,"{""klorantraniliprol 50 g/l""}","{""Penggerek batang padi"",""penggerek jagung Asia (Ostrinia furnacalis)"",""ulat kantong Metisa plana""}",,,,,FMC Indonesia (produsen) - https://ag.fmc.com/id/en/products/insecticides/prevathon-50-sc,true
+153,FNG-PRE-BSR,PREVICUR,Fungisida,Besar,116000,145000,20,7,"{""propamokarb HCl 722 g/l""}","{""Embun bulu (Peronospora destructor), busuk Phytophthora, rebah semai Pythium, bercak Alternaria, antraknosa Colletotrichum lagenarium, Pseudoperonospora cubensis""}",,,,,Bayer Indonesia (produsen) - https://www.bayer.com/en/id/previcur,true
+154,FNG-PRE-KCL,PREVICUR,Fungisida,Kecil,36000,45000,14,6,"{""propamokarb HCl 722 g/l""}","{""Embun bulu (Peronospora destructor), busuk Phytophthora, rebah semai Pythium, bercak Alternaria, antraknosa Colletotrichum lagenarium, Pseudoperonospora cubensis""}",,,,,Bayer Indonesia (produsen) - https://www.bayer.com/en/id/previcur,true
+155,INS-REG-STD,REGENT CAIR,Insektisida,Belum diisi,40000,50000,12,7,"{""fipronil 50 g/l""}","{""hama tanah: anjing tanah (Gryllotalpa), semut (Solenopsis), lalat bibit (Phyomya phaseoli)""}",,,,,products-asia.basf.com (produsen) - https://products-asia.basf.com/products/regent-50-sc-red,true
+156,INS-REG-STD-2,REGENT TABUR,Insektisida,Belum diisi,32000,40000,22,9,,,,,,,,true
+157,INS-RIZ-500ML,Rizotin 100 EC,Insektisida,500 ml,28000,35000,19,11,"{""Sipermetrin 100 g/l""}",,,,,,Daftar kandungan dari pemilik toko (Pak Usman); belum dicocokkan dengan label,true
+158,FNG-SAG-40G,Sagri-Bat 60/10 WP,Fungisida,40 g,32000,40000,13,10,"{""Dimetomorf 60%"",""Azoksistrobin 10%""}",,,,,,Daftar kandungan dari pemilik toko (Pak Usman); belum dicocokkan dengan label,true
+159,FNG-SCO-BSR,SCOR,Fungisida,Besar,148000,185000,6,3,"{""difenokonazol 250 g/l""}","{""Tepung (Podosphaera, Oidium), bercak ungu Alternaria porri, bercak daun Cercospora, hawar daun, karat daun, antraknosa, busuk batang padi, hawar pelepah, dll""}",,,,,Syngenta Indonesia (produsen) - https://www.syngenta.co.id/product/crop-protection/fungisida/score-250-ec,true
+160,FNG-SCO-KCL,SCOR,Fungisida,Kecil,52000,65000,11,5,"{""difenokonazol 250 g/l""}","{""Tepung (Podosphaera, Oidium), bercak ungu Alternaria porri, bercak daun Cercospora, hawar daun, karat daun, antraknosa, busuk batang padi, hawar pelepah, dll""}",,,,,Syngenta Indonesia (produsen) - https://www.syngenta.co.id/product/crop-protection/fungisida/score-250-ec,true
+161,INS-SIL-250ML,SILDOK,Insektisida,250 ml,52000,65000,5,4,,,,,,,,true
+162,INS-SIL-500ML,Sildok 50 EC,Insektisida,500 ml,88000,110000,14,5,"{""Betasiflutrin 50 g/l""}",,,,,,Daftar kandungan dari pemilik toko (Pak Usman); belum dicocokkan dengan label,true
+163,FNG-SIO-STD,SIODAN 20 WP,Fungisida,Belum diisi,52000,65000,21,7,,,,,,,,true
+164,INS-SUM-500ML,SUMO,Insektisida,500 ml,88000,110000,12,6,"{""Beta siflutrin 50 g/l""}",,,,,,Daftar kandungan dari pemilik toko (Pak Usman); belum dicocokkan dengan label,true
+165,INS-SUM-100ML,SUMO,Insektisida,100 ml,28000,35000,8,8,"{""Beta siflutrin 50 g/l""}",,,,,,Daftar kandungan dari pemilik toko (Pak Usman); belum dicocokkan dengan label,true
+166,INS-SUM-500ML-2,Sumo 1/2,Insektisida,500 ml,80000,100000,9,4,"{""Beta siflutrin 50 g/l""}",,,,,,Daftar kandungan dari pemilik toko (Pak Usman); belum dicocokkan dengan label,true
+167,INS-SUM-250ML,Sumo 1/4,Insektisida,250 ml,52000,65000,12,6,"{""Beta siflutrin 50 g/l""}",,,,,,Daftar kandungan dari pemilik toko (Pak Usman); belum dicocokkan dengan label,true
+168,PKM-SUP-STD-2,Super Gros KNO Kalium Nitrate,Pupuk Kimia/NPK,Belum diisi,46000,50000,0,5,,,,,,,,true
+169,ZPT-SUP-STD,Super Stik,ZPT & Perekat,Belum diisi,36000,45000,22,11,,,,,,,,true
+170,INS-TEN-STD,Tenit B,Insektisida,Belum diisi,160000,200000,7,3,,,,,,,,true
+171,INS-TEN-STD-2,Tenit K,Insektisida,Belum diisi,96000,120000,11,6,,,,,,,,true
+172,UMM-TOP-1-4,TOPSIN,Belum Dikategorikan,1/4,106000,125000,13,6,"{""metil tiofanat 70%""}","{""Busuk buah"",""bercak daun (tembakau)"",""kanker batang (jeruk, apel)""}",,,,,harga.web.id (toko online) - https://harga.web.id/bahan-aktif-harga-fungisida-topsin.info; belum dicocokkan dengan label,true
+173,UMM-TOP-KCL,TOPSIN,Belum Dikategorikan,Kecil,57000,67000,18,7,"{""metil tiofanat 70%""}","{""Busuk buah"",""bercak daun (tembakau)"",""kanker batang (jeruk, apel)""}",,,,,harga.web.id (toko online) - https://harga.web.id/bahan-aktif-harga-fungisida-topsin.info; belum dicocokkan dengan label,true
+174,UMM-TRI-1L,TRIDAWEK,Belum Dikategorikan,1 L,115000,135000,13,6,,,,,,,,true
+175,UMM-TRI-500ML,TRIDAWEK,Belum Dikategorikan,500 ml,69500,82000,14,5,,,,,,,,true
+176,INS-TRI-STD,Trisula 450 SL,Insektisida,Belum diisi,24000,30000,11,7,,,,,,,,true
+177,FNG-TRI-200G,Trivia 73 WP,Fungisida,200 g,80000,100000,13,6,"{""Fluopikolid 6%"",""Propineb 67%""}",,,,,,Daftar kandungan dari pemilik toko (Pak Usman); belum dicocokkan dengan label,true
+178,LNN-VEL-KCL,VELUM,Lainnya,Kecil,192000,240000,2,3,,,,,,,,true
+179,LNN-VEL-250ML,Velum Prime 400 SC,Lainnya,250 ml,320000,400000,3,2,"{""fluopyram 400 g/l""}","{""nematoda puru akar (Root-knot nematode Meloidogyne sp.)"",""Golden nematode Globodera sp""}",,,,,Bayer Indonesia (produsen) - https://www.bayer.com/en/id/velum,true
+180,FNG-VIC-BSR,VICTORY,Fungisida,Besar,72000,90000,11,6,"{""mankozeb 80%""}","{""bercak ungu (Alternaria porri), busuk daun (Phytophthora infestans), antraknosa (Colletotrichum capsici, Gloeosporium)""}",,,,,tokopedia.com (toko online) - https://www.tokopedia.com/helookhydro/fungisida-victory-80wp-kemasan-1kg-bahan-aktif-mankozeb-80; belum dicocokkan dengan label,true
+181,FNG-VIC-KCL,VICTORY,Fungisida,Kecil,64000,80000,13,5,"{""mankozeb 80% (Victory 80 WP)""}","{""bercak ungu (Alternaria porri), busuk daun (Phytophthora infestans), antraknosa (Colletotrichum capsici, Gloeosporium)""}",,,,,tokopedia.com (toko online) - https://www.tokopedia.com/helookhydro/fungisida-victory-80wp-kemasan-1kg-bahan-aktif-mankozeb-80; belum dicocokkan dengan label,true
+182,FNG-VIC-STD,Victory 13,Fungisida,Belum diisi,72000,90000,10,5,,,,,,,,true
+183,INS-WIN-250ML,Winder 1/4,Insektisida,250 ml,68000,85000,9,4,"{""imidakloprid 25%""}","{""wereng coklat, walang sangit, kutu daun, thrips, kutu kebul, rengit hijau, lalat buah""}",,,,,tokopedia.com (toko online) - https://www.tokopedia.com/find/winder-25-wp; belum dicocokkan dengan label,true
+184,INS-WIN-100ML,Winder 100 EC,Insektisida,100 ml,40000,50000,4,4,"{""Imidakloprid 100 g/l""}",,,,,,Daftar kandungan dari pemilik toko (Pak Usman); belum dicocokkan dengan label,true
+185,FNG-ZAM-BSR,ZAMPRO,Fungisida,Besar,176000,220000,6,2,"{""Ametoktradin 300 g/l"",""Dimetomorf 225 g/l""}",,,,,,Daftar kandungan dari pemilik toko (Pak Usman); belum dicocokkan dengan label,true
+186,FNG-ZAM-KCL,ZAMPRO,Fungisida,Kecil,80000,100000,20,6,"{""Ametoktradin 300 g/l"",""Dimetomorf 225 g/l""}",,,,,,Daftar kandungan dari pemilik toko (Pak Usman); belum dicocokkan dengan label,true
+187,UMM-ZEN-BSR,ZENICOR,Belum Dikategorikan,Besar,72000,85000,12,4,"{""Metribuzin 70%""}",,,,,,Daftar kandungan dari pemilik toko (Pak Usman); belum dicocokkan dengan label,true
+188,UMM-ZEN-KCL,ZENICOR,Belum Dikategorikan,Kecil,13000,15000,23,11,"{""Metribuzin 70%""}",,,,,,Daftar kandungan dari pemilik toko (Pak Usman); belum dicocokkan dengan label,true
+189,PKM-URE-50KG,Urea,Pupuk Kimia/NPK,50 kg,382000,415000,20,5,,,,,,,,true
